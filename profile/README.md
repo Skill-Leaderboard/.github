@@ -1,19 +1,22 @@
-<img align="right" width="230" alt="" src="https://raw.githubusercontent.com/Skill-Leaderboard/.github/main/profile/hero-podium.svg">
+<img align="right" width="165" alt="" src="https://raw.githubusercontent.com/Skill-Leaderboard/.github/main/profile/hero-podium.svg">
 
 # Skill Leaderboard
 
-Find AI agent skills for a task, read the original instructions and compare the repositories that publish them.
+Find AI agent skills for Claude Code, Codex, GitHub Copilot and more. Read the original instructions, compare setup requirements and see examples of what people have made.
 
-[Live leaderboard](https://www.skillleaderboard.com/) · [Daily GitHub rankings](https://github.com/Skill-Leaderboard/skill-leaderboard) · [Browse by agent](https://www.skillleaderboard.com/best#agents)
+[Search Skill Leaderboard](https://www.skillleaderboard.com/) · [Browse by task or agent](https://www.skillleaderboard.com/best) · [See demos](https://www.skillleaderboard.com/showroom)
 
-## Find a skill
+## What are you working on?
 
-Start with [content writing](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/categories/content-writing.md), [SEO](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/categories/seo.md) or [code review](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/categories/code-review.md). Explore [all tasks and categories](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/categories/README.md) or [browse by role](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/roles/README.md).
+| I want to… | Start here |
+| --- | --- |
+| Review a pull request | [Choose a skill for a diff, a SQL query or reviewer feedback](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/guides/pull-request-review.md) |
+| Get oriented in a new repo | [Explore codebase understanding skills](https://www.skillleaderboard.com/best/codebase-understanding) |
+| Improve a website | [Frontend design](https://www.skillleaderboard.com/best/frontend-design) · [Accessibility](https://www.skillleaderboard.com/best/accessibility) · [SEO](https://www.skillleaderboard.com/best/seo) |
+| Publish my own skill | [Compare tools for skill authors](https://www.skillleaderboard.com/role/skill-authors) |
 
-[Install the skill finder](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/INSTALL.md) for Codex or Claude Code, or [connect with MCP and the API](https://www.skillleaderboard.com/developers).
+## Follow what’s changing
 
-## Track repository growth
+[Explore the GitHub directory](https://github.com/Skill-Leaderboard/skill-leaderboard) for dated rankings and weekly movers outside the top 50. On the site, [discover new repositories](https://www.skillleaderboard.com/new) or [compare seven-day growth rates](https://www.skillleaderboard.com/trending). Stars measure interest in a repository. Check individual skills against your task.
 
-Compare [weekly](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/growth/weekly.md) and [monthly](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/growth/monthly.md) changes in GitHub stars. Stars measure interest in a whole repository, which can contain many individual skills.
-
-[How rankings work](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/METHODOLOGY.md) · [Add a live rank badge to your README](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/badges.md)
+[Install the skill finder](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/INSTALL.md) · [Connect with MCP or the API](https://www.skillleaderboard.com/developers) · [How rankings work](https://github.com/Skill-Leaderboard/skill-leaderboard/blob/main/METHODOLOGY.md)
